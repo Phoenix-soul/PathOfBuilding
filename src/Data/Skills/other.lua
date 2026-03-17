@@ -1207,8 +1207,8 @@ skills["GemDetonateMines"] = {
 	},
 }
 skills["SupportDivineBlessing"] = {
-	name = "Divine Blessing",
-	description = "Supports aura skills that create permanent auras around you, changing their reservation to a cost and making them temporary. Cannot support banner or stance skills.",
+	name = "SupportDivineBlessing",
+	hidden = true,
 	color = 1,
 	support = true,
 	requireSkillTypes = { SkillType.CanHaveBlessing, },
@@ -1382,8 +1382,8 @@ skills["ElementalAegis"] = {
 	},
 }
 skills["SupportEarthbreaker"] = {
-	name = "Earthbreaker",
-	description = "Supports slam skills, causing them to summon an ancestor totem that uses the skill for you while you're near it. Being near it grants you increased area of effect for melee skills.",
+	name = "SupportEarthbreaker",
+	hidden = true,
 	color = 1,
 	support = true,
 	requireSkillTypes = { SkillType.Slam, SkillType.Totemable, SkillType.AND, },
